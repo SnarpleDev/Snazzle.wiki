@@ -1,4 +1,4 @@
-A Snazzle theme, for now, is just a basic CSS file with the name format `styles-*.css`. On the `subforum-rework` branch, whatever is between `styles-` and `.css` is the theme's name in the theme picker.
+A Snazzle theme, for now, is just a basic CSS file with the name format `styles-*.css`. Whatever is between `styles-` and `.css` is the theme's name in the theme picker.
 
 ## Instructions
 1. Fork the repo.
