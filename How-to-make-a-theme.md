@@ -5,7 +5,7 @@ A Snazzle theme, for now, is just a basic CSS file with the name format `styles-
 
 2. Then, all you have to do is copy either `styles-choco.css` or `template-theme.css` into a new file and rename it using the naming convention and tweak the colours and whatnot.
 
-3. You need to add your theme to the theme picker, by adding a new `<option>` tag in `templates/settings.html`. On the `subforum-rework` branch, you don't need to do this.
+3. You also need to add your background colour to the main.py file (around line 188) as an elif to the `if theme == "choco":` statement as a new elif. (See the code comments for more details.)
 
 4. Finally, create a pull request on the main repo, and most likely your theme will get accepted.
 
