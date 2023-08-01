@@ -10,7 +10,6 @@ If there are any bugs, [create an issue](https://github.com/redstone-scratch/Sna
 We'll get to you as soon as possible.
 
 If you're on Replit, you're done! You can leave now.
-<!--
 # Elsewhere
 ...but if you're not on Replit, it's a lot more complicated than that.
 
@@ -46,4 +45,3 @@ Finally, go to `main.py` and change `host` and `port` on line 356, or under wher
 ```
 
 And you're done! Now you can fiddle around with your new public server and question why you didn't just use Replit.
--->
