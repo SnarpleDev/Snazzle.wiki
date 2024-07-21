@@ -24,7 +24,7 @@ And you're done! That's literally it.
 ### (Linux only) SPS as a `systemd` service
 If you want to install SPS as a systemd service, just add the `--create-service` flag. This will create the service, but you will need to enable it:
 ```sh
-systemd --user enable snazzle_prod_service
+systemctl --user enable snazzle_prod_service
 ```
 This will make it run at login. If you want it to run at boot without logging in, run:
 ```
