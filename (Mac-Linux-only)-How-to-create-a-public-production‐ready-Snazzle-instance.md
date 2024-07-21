@@ -19,6 +19,6 @@ Ideally you should forward that port on your router, or use something like Cloud
 3. **Run `python3 app.py`** -
 Snazzle's dependency auto-installer should install everything for you.
 
-> If you want to install Snazzle as a systemd service, just add the `--create-service` flag. This will create the service, make it run at boot, and reboot your system.
+> (Linux only) If you want to install Snazzle as a systemd service, just add the `--create-service` flag. This will create the service, make it run at boot, and reboot your system.
 
 And you're done! That's literally it.
