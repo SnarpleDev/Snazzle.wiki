@@ -9,7 +9,7 @@ There will be a version of SPS for Windows in the future that may not be as perf
 - A text editor (even Notepad will do)
 - `libev` (either `libev` (`brew`, `pacman`), `libev-dev` (`apt`), or `libev-devel` (`dnf`) on your package manager of choice)
 - A C compiler
-- `systemd`
+- `systemd` (Linux-only requirement, and optional as well)
 
 ## Installation
 1. **Download the source code** and extract it -
